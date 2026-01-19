@@ -1,5 +1,11 @@
 import { useEffect, useState } from "react";
 import Prayer from "./Component/Prayer";
+import Rabat from './assets/cities/Rabat.jpg'
+import Casablanca from './assets/cities/Casablanca.jpg'
+import Fez from './assets/cities/Fez.jpg'
+import Marrakesh from './assets/cities/Marrakesh.jpg'
+import Tangier from './assets/cities/Tangier.jpg'
+import Agadir from './assets/cities/Agadir.jpg'
 
 function App() {
   const [PayerTime, setPayerTime] = useState({});
@@ -12,13 +18,17 @@ function App() {
     { name: "مراكش", value: "Marrakesh" },
     { name: "طنجة", value: "Tangier" },
     { name: "أكادير", value: "Agadir" },
-    { name: "مكناس", value: "Meknes" },
-    { name: "وجدة", value: "Oujda" },
-    { name: "القنيطرة", value: "Kenitra" },
-    { name: "تطوان", value: "Tetouan" },
-    { name: "آسفي", value: "Safi" },
-    { name: "الجديدة", value: "El Jadida" },
+
   ];
+  const cityImages = {
+    Rabat: Rabat,
+    Casablanca: Casablanca,
+    Fez: Fez,
+    Marrakesh: Marrakesh,
+    Tangier: Tangier,
+    Agadir: Agadir,
+  };
+
   let currentDate = new Date().toLocaleDateString("en-GB").replaceAll("/", "-");
 
   useEffect(() => {
@@ -54,7 +64,9 @@ function App() {
 
   return (
     <>
-      <section>
+      <section style={{
+        backgroundImage: `url(${cityImages[City]})`
+      }}>
         <div className="container">
           <div className="top-container">
             <div className="city">
