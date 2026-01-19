@@ -20,7 +20,7 @@ section .container {
   width: 650px;
   background-color: #332a224e;
   padding: 30px 25px;
-  backdrop-filter: blur(10px);
+  backdrop-filter: blur(1px);
   border-radius: 10px;
   border: solid 1px #d7d7d74e;
   margin-right: 25vh;
